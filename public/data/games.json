@@ -1,6 +1,31 @@
 {
   "games": [
     {
+      "slug": "roch-island",
+      "title": "Roch Island",
+      "tagline": "Build, trade, and settle the island.",
+      "description": "A build-and-trade board game for family night, played on everybody's phone. Settle the island, roll for wood, brick, sheep, wheat and ore, trade with each other or the harbors, and race to 10 points. Bots fill any empty seats, so two or three people can still play a full game.",
+      "players": "3–4",
+      "categories": ["Family"],
+      "platform": "web",
+      "status": "ready",
+      "url": "https://roch-island.onrender.com",
+      "embed": true,
+      "prewarm": true,
+      "featured": false,
+      "badge": "New",
+      "art": "island",
+      "accent": "#2f8f9d",
+      "where": "In the browser",
+      "howToPlay": [
+        "One person hosts a room. Everyone else joins with the code on their own phone. Add a bot for any empty seat.",
+        "Everybody places two settlements and two roads. The second round goes in reverse order.",
+        "On your turn, roll. Every tile with that number pays its resource to the settlements and cities touching it.",
+        "Spend resources on roads, settlements, cities and development cards. Trade with other players or the harbors.",
+        "First to 10 points on their own turn wins. Longest Road and Largest Army are worth 2 each."
+      ]
+    },
+    {
       "slug": "know-your-roch",
       "title": "Know Your Roch",
       "tagline": "How well do you know your people?",
