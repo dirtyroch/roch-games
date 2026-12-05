@@ -8,6 +8,7 @@ The site is static HTML, CSS, and JavaScript. The whole catalog lives in [`publi
 
 | Game | Where it runs |
 | --- | --- |
+| Truth or Cluck | Browser. Bluffing trivia party game for 2–10, plus a TV screen. Marked New. |
 | Roch-a-Doodle | Browser. Drawing telephone for 3–12. |
 | Rochasaurus Rex | Browser. Quip-and-vote party game for 3–10. Featured on the home page. |
 | Roch Island | Browser. Build-and-trade island board game for 3–4 phones; bots fill empty seats. Marked New. |
@@ -36,7 +37,7 @@ That validates `public/data/games.json` (slugs, categories, player counts, how-t
 ## Add a game
 
 1. Add an object to the `games` array in `public/data/games.json`. Order in that array is the order on the shelf.
-2. Point `art` at a drawing in `public/js/art.js` (`doodle`, `rex`, `family`, `cookout`, `daybreak`, `island`). An unknown name falls back to a plain mark, so a new game still renders.
+2. Point `art` at a drawing in `public/js/art.js` (`doodle`, `rex`, `family`, `cookout`, `daybreak`, `island`, `cluck`). An unknown name falls back to a plain mark, so a new game still renders.
 3. Set `featured` on exactly one game. Use `"badge": "New"` for a new tile. Categories are `Party`, `Roblox`, `Family`, and `Coming soon`.
 4. Run `npm test`.
 

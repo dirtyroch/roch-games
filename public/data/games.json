@@ -1,6 +1,31 @@
 {
   "games": [
     {
+      "slug": "truth-or-cluck",
+      "title": "Truth or Cluck",
+      "tagline": "Write a lie, spot the truth, crow about it.",
+      "description": "A bluffing trivia party game for family night. Every question is a weird-but-true fact with a blank in it. Everybody secretly writes a fake answer, the lies get shuffled in with the truth, and you try to spot the real one while fooling your friends. Sheriff Cluck hosts from the shared TV screen.",
+      "players": "2–10",
+      "categories": ["Party", "Family"],
+      "platform": "web",
+      "status": "ready",
+      "url": "https://truth-or-cluck.onrender.com",
+      "embed": true,
+      "prewarm": true,
+      "featured": false,
+      "badge": "New",
+      "art": "cluck",
+      "accent": "#e2483a",
+      "where": "In the browser",
+      "howToPlay": [
+        "One person hosts a room. Everyone else joins with the code on their own phone, or scans the QR code on the TV.",
+        "A fact appears with a blank. Write a believable lie. Stuck? Tap Lie for me.",
+        "All the lies are shuffled with the truth. Pick the one you think is real. You can't pick your own.",
+        "The reveal shows who wrote each lie, who fell for it, and the truth. Tap a thumbs-up on the funniest ones.",
+        "Act 2 doubles the points. The Final Cluck is two questions with one lie, for triple points. The winner is the Top Cluck."
+      ]
+    },
+    {
       "slug": "roch-island",
       "title": "Roch Island",
       "tagline": "Build, trade, and settle the island.",

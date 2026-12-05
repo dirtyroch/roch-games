@@ -291,6 +291,71 @@ function island(uid) {
   `);
 }
 
+
+function cluck(uid) {
+  return shell(uid, `
+    <defs>
+      <linearGradient id="${uid}-sky" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#16203a"/>
+        <stop offset=".5" stop-color="#3a2a62"/>
+        <stop offset=".8" stop-color="#b5446a"/>
+        <stop offset="1" stop-color="#ff8a4a"/>
+      </linearGradient>
+    </defs>
+    <rect width="640" height="400" fill="url(#${uid}-sky)"/>
+    <g fill="#fff" opacity=".85">
+      <circle cx="70" cy="40" r="2"/><circle cx="130" cy="28" r="1.6"/><circle cx="200" cy="52" r="2"/>
+      <circle cx="310" cy="24" r="1.5"/><circle cx="430" cy="44" r="2"/><circle cx="520" cy="30" r="1.6"/>
+      <circle cx="580" cy="58" r="2"/><circle cx="90" cy="78" r="1.4"/><circle cx="250" cy="64" r="1.6"/>
+    </g>
+    <path d="M0 300c90-30 160-10 240 6 90 18 150-28 240-10 70 14 100-8 160 10v94H0z" fill="#3a2458"/>
+    <path d="M0 330c80-16 140 8 230-4 100-14 150 16 250 4 70 8 100-10 160 8v62H0z" fill="#2a1844"/>
+    <g fill="#24162e" stroke="#24162e" stroke-linecap="round">
+      <path d="M86 328c2-44 8-70 10-96 10 24 16 52 18 96z"/>
+      <path d="M76 270h28" stroke-width="10"/><path d="M108 284h18" stroke-width="8"/>
+      <path d="M548 332c2-48 8-76 10-104 10 26 16 56 18 104z"/>
+      <path d="M538 272h28" stroke-width="10"/><path d="M570 288h16" stroke-width="8"/>
+    </g>
+    <g transform="translate(48 108)">
+      <rect x="24" y="156" width="22" height="54" fill="#24162e"/>
+      <rect x="164" y="156" width="22" height="54" fill="#24162e"/>
+      <rect x="0" y="0" width="210" height="168" rx="18" fill="#fff8ec" stroke="#2a1810" stroke-width="6"/>
+      <path d="M22 46h118" stroke="#f0b429" stroke-width="8" stroke-linecap="round"/>
+      <path d="M22 74h78" stroke="#2a1810" stroke-width="6" stroke-linecap="round" opacity=".35"/>
+      <rect x="22" y="100" width="126" height="36" rx="8" fill="#ffe08a" stroke="#e2483a" stroke-width="4"/>
+      <text x="85" y="126" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#e2483a">?????</text>
+      <path d="M22 154h90" stroke="#2a1810" stroke-width="6" stroke-linecap="round" opacity=".35"/>
+    </g>
+    <g transform="translate(318 70)" stroke="#2a1810" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <ellipse cx="148" cy="292" rx="72" ry="12" fill="#24162e" opacity=".35" stroke="none"/>
+      <path d="M78 200C28 184 10 128 28 78 58 108 86 140 118 172z" fill="#5a4fd8"/>
+      <path d="M84 214C32 222 8 178 20 132 52 154 84 176 114 200z" fill="#8fa2ff"/>
+      <path d="M94 188C58 160 50 108 78 74 100 108 120 136 138 160z" fill="#7ed3a0"/>
+      <ellipse cx="168" cy="210" rx="68" ry="74" fill="#ff6b5b"/>
+      <ellipse cx="178" cy="208" rx="36" ry="44" fill="#fff8ec"/>
+      <path d="M150 196L200 196 175 236z" fill="#d63a2d"/>
+      <circle cx="162" cy="204" r="2.8" fill="#fff" stroke="none"/>
+      <circle cx="176" cy="206" r="2.8" fill="#fff" stroke="none"/>
+      <circle cx="170" cy="214" r="2.8" fill="#fff" stroke="none"/>
+      <path d="M132 230l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z" fill="#ffd43b" stroke-width="3.5"/>
+      <circle cx="196" cy="132" r="48" fill="#ff6b5b"/>
+      <path d="M176 92c-4-22 14-34 26-16 6-18 26-16 28 6 14-12 30 6 16 24" fill="#e23d55"/>
+      <circle cx="214" cy="124" r="15" fill="#fff8ec"/>
+      <circle cx="218" cy="122" r="6.5" fill="#2a1810" stroke="none"/>
+      <circle cx="221" cy="119" r="2.2" fill="#fff" stroke="none"/>
+      <path d="M240 132l30 8-30 11z" fill="#ffb238"/>
+      <path d="M204 148c0 14 16 14 16 0z" fill="#e23d55"/>
+      <path d="M148 228c6 40 16 70 4 80M186 232c2 42 8 72-8 80" fill="none"/>
+      <path d="M140 308c14 8 30 8 42 0M176 314c14 8 30 6 40-4" fill="none"/>
+      <g transform="rotate(-8 196 92)">
+        <ellipse cx="196" cy="96" rx="72" ry="16" fill="#8b3a2b"/>
+        <path d="M160 92c2-36 18-56 36-56 20 0 34 20 36 56z" fill="#a05630"/>
+        <path d="M188 86l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#ffd43b" stroke-width="2.5"/>
+      </g>
+    </g>
+  `);
+}
+
 function plain() {
   return shell("plain", `
     <rect width="640" height="400" fill="#f0b429"/>
@@ -299,7 +364,7 @@ function plain() {
   `);
 }
 
-const ARTS = { doodle, rex, family, cookout, daybreak, island, plain };
+const ARTS = { doodle, rex, family, cookout, daybreak, island, cluck, plain };
 
 export function gameArt(name, uid = "art") {
   const draw = ARTS[name] || ARTS.plain;
