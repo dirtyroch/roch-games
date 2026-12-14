@@ -356,6 +356,28 @@ function cluck(uid) {
   `);
 }
 
+function poker(uid) {
+  const chip = (x, y, c, e) => `<g transform="translate(${x} ${y})"><ellipse cx="0" cy="8" rx="34" ry="12" fill="#0a2a1a" opacity=".35"/><ellipse cx="0" cy="0" rx="34" ry="12" fill="${c}" stroke="#1b1b1b" stroke-width="3"/><g stroke="${e}" stroke-width="6"><path d="M-30 -5v8"/><path d="M30 -5v8"/><path d="M-8 -11v6"/><path d="M8 5v6"/></g><ellipse cx="0" cy="0" rx="20" ry="6.5" fill="none" stroke="${e}" stroke-width="2.5"/></g>`;
+  const stack = (x, y, c, e, n) => Array.from({ length: n }, (_, i) => chip(x, y - i * 10, c, e)).join("");
+  const card = (x, r, rank, suit, col) => `<g transform="translate(${x} 150) rotate(${r})"><rect x="-58" y="-82" width="116" height="164" rx="12" fill="#fffdf6" stroke="#1b1b1b" stroke-width="5"/><text x="-40" y="-44" font-family="Georgia, serif" font-size="38" font-weight="700" fill="${col}">${rank}</text><text x="0" y="34" text-anchor="middle" font-family="Georgia, serif" font-size="74" fill="${col}">${suit}</text></g>`;
+  return shell(uid, `
+    <defs>
+      <radialGradient id="${uid}-felt" cx=".5" cy=".45" r=".7">
+        <stop offset="0" stop-color="#2f9e5f"/><stop offset=".7" stop-color="#17663a"/><stop offset="1" stop-color="#0c3f24"/>
+      </radialGradient>
+    </defs>
+    <rect width="640" height="400" fill="#3b2414"/>
+    <ellipse cx="320" cy="214" rx="300" ry="176" fill="#6b3d1f" stroke="#2a1810" stroke-width="6"/>
+    <ellipse cx="320" cy="214" rx="270" ry="150" fill="url(#${uid}-felt)" stroke="#f0b429" stroke-width="3" stroke-dasharray="4 10"/>
+    ${card(250, -10, "A", "\u2660", "#1b1b1b")}
+    ${card(350, 9, "K", "\u2665", "#d62f3a")}
+    ${stack(150, 300, "#d62f3a", "#fff", 3)}
+    ${stack(232, 322, "#1b1b1b", "#f0b429", 4)}
+    ${stack(410, 322, "#7d3cc8", "#fff", 5)}
+    ${stack(492, 300, "#f0b429", "#d62f3a", 6)}
+  `);
+}
+
 function plain() {
   return shell("plain", `
     <rect width="640" height="400" fill="#f0b429"/>
@@ -364,7 +386,7 @@ function plain() {
   `);
 }
 
-const ARTS = { doodle, rex, family, cookout, daybreak, island, cluck, plain };
+const ARTS = { doodle, rex, family, cookout, daybreak, island, cluck, poker, plain };
 
 export function gameArt(name, uid = "art") {
   const draw = ARTS[name] || ARTS.plain;

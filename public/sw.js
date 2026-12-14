@@ -1,4 +1,4 @@
-const CACHE = "roch-games-v2";
+const CACHE = "roch-games-v3";
 
 const PRECACHE = [
   "/index.html",
