@@ -26,11 +26,10 @@ function tile(game) {
     <a class="tile" href="${esc(gameHref(game))}" style="--accent:${esc(game.accent)}">
       <div class="cover-wrap">
         ${gameArt(game.art, "tile-" + game.slug)}
-        <div class="badges">${badgeHtml(game)}</div>
         <span class="tile-cta" aria-hidden="true">${game.status === "coming-soon" ? "Take a look" : "Play"} &rarr;</span>
       </div>
       <div class="tile-body">
-        <h3 class="tile-title">${esc(game.title)}</h3>
+        <div class="tile-head"><h3 class="tile-title">${esc(game.title)}</h3>${badgeHtml(game) ? `<div class="badges">${badgeHtml(game)}</div>` : ""}</div>
         <p class="tile-tag">${esc(game.tagline)}</p>
         <p class="tile-meta">
           <span class="meta meta-accent">${esc(playerLabel(game))}</span>

@@ -119,8 +119,9 @@ main { padding-bottom: 56px; }
 .grid { display: grid; gap: 20px; grid-template-columns: 1fr; }
 .tile { position: relative; display: flex; flex-direction: column; min-height: 100%; background: var(--surface); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: inherit; border: 1px solid var(--line); transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
 .tile .cover-wrap { border-bottom: 1px solid var(--line); }
-.badges { position: absolute; top: 12px; left: 12px; display: flex; gap: 6px; }
-.badge { border-radius: 999px; padding: 4px 11px; font-family: var(--display); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; background: #fff; color: #1a1d5c; }
+.tile-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.badges { display: flex; gap: 6px; flex: none; }
+.badge { border-radius: 999px; padding: 4px 11px; font-family: var(--display); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; background: #fff; color: #1a1d5c; white-space: nowrap; }
 .badge-new { background: var(--yellow); }
 .tile-cta { position: absolute; left: 50%; bottom: 14px; transform: translate(-50%, 8px); opacity: 0; display: none; align-items: center; gap: 6px; padding: 10px 18px; border-radius: 12px; background: var(--yellow); color: #1a1d5c; font-family: var(--display); font-weight: 800; font-size: 0.95rem; box-shadow: 0 4px 0 var(--yellow-deep); transition: opacity 0.18s ease, transform 0.18s ease; }
 .tile-body { display: flex; flex-direction: column; gap: 4px; padding: 16px 18px 18px; flex: 1; }
