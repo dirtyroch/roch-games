@@ -81,7 +81,7 @@ function render(game) {
           `).join("")}
         </ol>
       </article>
-      <div class="game-art">${gameArt(game.art, `page-${game.slug}`)}</div>
+      <div class="game-art"><div class="cover-wrap">${gameArt(game.art, "hero")}</div></div>
     </div>`;
 
   const play = root.querySelector("[data-play]");

@@ -1,4 +1,4 @@
-const CACHE = "roch-games-v3";
+const CACHE = "roch-games-v4";
 
 const PRECACHE = [
   "/index.html",
@@ -11,6 +11,15 @@ const PRECACHE = [
   "/js/pwa.js",
   "/data/games.json",
   "/manifest.webmanifest",
+  "/fonts/poppins-800.woff2",
+  "/fonts/poppins-700.woff2",
+  "/fonts/jakarta.woff2",
+  "/covers/poker.svg",
+  "/covers/cluck.svg",
+  "/covers/island.svg",
+  "/covers/family.svg",
+  "/covers/doodle.svg",
+  "/covers/rex.svg",
   "/icons/favicon.svg",
   "/icons/logo.svg",
   "/icons/icon-192.png",

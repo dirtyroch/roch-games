@@ -18,7 +18,7 @@
       "featured": false,
       "badge": "New",
       "art": "poker",
-      "accent": "#17663a",
+      "accent": "#2fa866",
       "where": "In the browser",
       "howToPlay": [
         "One person hosts a table. Everyone else joins with the 4-letter code on their own phone. No accounts, and bots can fill seats.",
@@ -46,7 +46,7 @@
       "featured": false,
       "badge": "New",
       "art": "cluck",
-      "accent": "#e2483a",
+      "accent": "#7b84e8",
       "where": "In the browser",
       "howToPlay": [
         "One person hosts a room. Everyone else joins with the code on their own phone, or scans the QR code on the TV.",
@@ -73,7 +73,7 @@
       "featured": false,
       "badge": "New",
       "art": "island",
-      "accent": "#2f8f9d",
+      "accent": "#2fb5d6",
       "where": "In the browser",
       "howToPlay": [
         "One person hosts a room. Everyone else joins with the code on their own phone. Add a bot for any empty seat.",
@@ -101,7 +101,7 @@
       "featured": false,
       "badge": "New",
       "art": "family",
-      "accent": "#e25b2a",
+      "accent": "#ff8a57",
       "where": "In the browser",
       "howToPlay": [
         "One person hosts a room. Everyone else joins with the code, each on their own phone.",
@@ -128,7 +128,7 @@
       "featured": false,
       "badge": null,
       "art": "doodle",
-      "accent": "#e0702a",
+      "accent": "#f06c9b",
       "where": "In the browser",
       "howToPlay": [
         "Open a room and send the link. Everyone picks a doodler name. No accounts.",
@@ -155,7 +155,7 @@
       "featured": true,
       "badge": null,
       "art": "rex",
-      "accent": "#2f9e57",
+      "accent": "#4fd1a5",
       "where": "In the browser",
       "howToPlay": [
         "Share the room link. You need 3 to 10 players, and a nickname is enough.",
@@ -163,59 +163,6 @@
         "Each prompt puts exactly two answers head to head.",
         "Everyone else votes. Sweep the votes and you pick up a bonus.",
         "Later rounds are worth more. Put a laptop or TV on the table as the big screen if you want the whole room in on the laugh."
-      ]
-    },
-    {
-      "slug": "backyard-cookout",
-      "title": "Backyard Cookout",
-      "tagline": "A Texas BBQ tycoon with a raccoon on plates.",
-      "description": "Fire up the pit and build a backyard smokehouse, one plate at a time. You start at a rusty grill, cook for a yard full of critter customers, and let Jimothy the raccoon waiter run the tables. Ring Big Bertha, chase the Saturday Cook-Off, and grow the yard until the smoker is legendary.",
-      "players": "Up to 10",
-      "categories": [
-        "Roblox"
-      ],
-      "platform": "roblox",
-      "status": "ready",
-      "url": "https://www.roblox.com/games/103352315081467",
-      "embed": false,
-      "prewarm": false,
-      "featured": false,
-      "badge": null,
-      "art": "cookout",
-      "accent": "#c2410c",
-      "where": "Roblox",
-      "howToPlay": [
-        "Hit Play on Roblox. The experience opens in Roblox, not inside this page.",
-        "Start at the pit. Grill burgers, smoke brisket, and plate tomahawk steaks.",
-        "Serve the critter customers as they wander into the yard. Jimothy handles the tables.",
-        "Ring Big Bertha, grow the backyard, and show up for the Saturday Cook-Off.",
-        "Invite up to 10 friends when the smoker is hot."
-      ]
-    },
-    {
-      "slug": "daybreak-on-the-harvesting",
-      "title": "Daybreak on the Harvesting",
-      "tagline": "Forty-eight players. One sunrise.",
-      "description": "A battle royale for when the sun comes up over the fields. Forty-eight players, one winner, and a harvest that does not stay quiet. The match is not open yet. The tile is on the shelf so you know where to look.",
-      "players": "48",
-      "categories": [
-        "Roblox",
-        "Coming soon"
-      ],
-      "platform": "roblox",
-      "status": "coming-soon",
-      "url": null,
-      "embed": false,
-      "prewarm": false,
-      "featured": false,
-      "badge": null,
-      "art": "daybreak",
-      "accent": "#e39b2b",
-      "where": "Roblox, when it opens",
-      "howToPlay": [
-        "This one is still in the shed. The page is here so the shelf is ready.",
-        "When the doors open, 48 players drop into a battle royale as the sun comes up over the fields.",
-        "Scavenge, move with the circle, and be the last one standing at daybreak."
       ]
     }
   ]

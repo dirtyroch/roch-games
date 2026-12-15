@@ -3,7 +3,6 @@ export const FILTERS = [
   { id: "Party", label: "Party" },
   { id: "Roblox", label: "Roblox" },
   { id: "Family", label: "Family" },
-  { id: "Coming soon", label: "Coming soon" },
 ];
 
 export function esc(value) {

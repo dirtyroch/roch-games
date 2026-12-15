@@ -3,49 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#fff8f1">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#14152f">
+  <meta name="color-scheme" content="dark">
   <meta name="description" content="Play a Roch game. No accounts.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Roch Games">
+  <meta property="og:title" content="Play · Roch Games">
+  <meta property="og:description" content="Play a Roch game. No accounts.">
+  <meta property="og:image" content="https://roch-games.onrender.com/covers/og.png">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Roch Games">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Play · Roch Games</title>
   <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
   <link rel="manifest" href="/manifest.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/poppins-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to the game</a>
   <header class="site-header">
-    <a class="brand" href="/">
-      <img src="/icons/logo.svg" width="44" height="44" alt="">
-      <p class="brand-name">Roch <span>Games</span></p>
-    </a>
-    <p class="header-note">No accounts. Just a link.</p>
-    <div class="header-actions">
-      <button class="btn btn-secondary" id="install-btn" type="button" hidden>Install</button>
+    <div class="bar">
+      <a class="brand" href="/" aria-label="Roch Games home">
+        <img src="/icons/logo.svg" width="40" height="40" alt="">
+        <span class="brand-name">Roch <b>Games</b></span>
+      </a>
+      <nav class="nav" aria-label="Site">
+        <a class="nav-link" href="/#games">Games</a>
+        <button class="btn btn-ghost btn-sm" id="install-btn" type="button" hidden>Install</button>
+      </nav>
     </div>
   </header>
   <main id="main">
     <div class="wrap" id="play-root">
-      <p class="loading">Setting the table…</p>
+      <div class="skeleton" aria-hidden="true"></div>
+      <p class="loading sr-only" role="status">Loading…</p>
     </div>
   </main>
   <footer class="site-footer">
-    <p>Roch Games is Mike Rocha’s shelf. Pass the link around the table.</p>
+    <div class="wrap foot">
+      <div class="foot-brand"><img src="/icons/logo.svg" width="32" height="32" alt=""><span>Roch Games</span></div>
+      <p>Pass the link around the table.</p>
+    </div>
   </footer>
   <div class="stage" id="stage" hidden role="dialog" aria-modal="true" aria-labelledby="stage-title">
     <div class="stage-bar">
-      <button class="btn btn-ghost" type="button" data-close>Back</button>
+      <button class="btn btn-ghost btn-sm" type="button" data-close>Back</button>
       <div class="stage-title">
         <strong data-title id="stage-title">Game</strong>
         <span data-wake>Waking up the server…</span>
       </div>
-      <a class="btn btn-ghost" data-full href="/" target="_blank" rel="noopener noreferrer">
+      <a class="btn btn-ghost btn-sm" data-full href="/" target="_blank" rel="noopener noreferrer">
         <span class="wide">Open full screen</span>
         <span class="narrow">Full screen</span>
         <span class="sr-only">(opens in a new tab)</span>

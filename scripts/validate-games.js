@@ -22,6 +22,8 @@ const REQUIRED_FILES = [
   "public/icons/favicon.svg",
   "public/icons/icon-192.png",
   "public/icons/icon-512.png",
+  "public/icons/icon-maskable-512.png",
+  "public/fonts/poppins-800.woff2",
   "public/icons/apple-touch-icon.png",
   "render.yaml",
 ];
@@ -47,13 +49,12 @@ function isHttps(value) {
 }
 
 function artIds() {
-  const source = fs.readFileSync(artPath, "utf8");
-  const match = source.match(/const ARTS = \{([^}]+)\}/);
-  if (!match) {
-    fail("public/js/art.js is missing the ARTS map.");
+  const dir = path.join(root, "public", "covers");
+  if (!fs.existsSync(dir)) {
+    fail("public/covers is missing.");
     return new Set();
   }
-  return new Set(match[1].split(",").map((part) => part.trim()).filter(Boolean));
+  return new Set(fs.readdirSync(dir).filter((name) => name.endsWith(".svg")).map((name) => name.slice(0, -4)));
 }
 
 function validateShape(games, ids) {
@@ -83,7 +84,7 @@ function validateShape(games, ids) {
     if (typeof game.tagline === "string" && game.tagline.length > 90) fail(`${name}: tagline is too long for a tile.`);
     if (typeof game.description === "string" && game.description.length < 80) fail(`${name}: description is too short.`);
     if (!/^#[0-9a-fA-F]{6}$/.test(game.accent || "")) fail(`${name}: accent must be a #rrggbb color.`);
-    if (!ids.has(game.art)) fail(`${name}: art "${game.art}" is not in public/js/art.js.`);
+    if (!ids.has(game.art)) fail(`${name}: art "${game.art}" has no cover at public/covers/<art>.svg.`);
     if (game.badge !== null && game.badge !== "New") fail(`${name}: badge must be null or "New".`);
     if (!Array.isArray(game.categories) || game.categories.length === 0) fail(`${name}: categories must be a non-empty array.`);
     else {

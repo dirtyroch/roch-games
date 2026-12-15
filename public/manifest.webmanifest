@@ -1,15 +1,18 @@
 {
   "name": "Roch Games",
   "short_name": "Roch Games",
-  "description": "Mike Rocha's games, in one link. No accounts.",
+  "description": "Party games for up to 10 people. No accounts.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#fff8f1",
-  "theme_color": "#fff8f1",
+  "background_color": "#14152f",
+  "theme_color": "#14152f",
   "lang": "en",
-  "categories": ["games", "entertainment"],
+  "categories": [
+    "games",
+    "entertainment"
+  ],
   "icons": [
     {
       "src": "/icons/icon-192.png",
@@ -24,7 +27,7 @@
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-512.png",
+      "src": "/icons/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
