@@ -1,6 +1,34 @@
 {
   "games": [
     {
+      "slug": "bible-opoly",
+      "title": "Bible-opoly",
+      "tagline": "From Genesis to Heaven — official Monopoly rules.",
+      "description": "Travel the Bible in order on a chronological 40-space board, from Egypt and the Wilderness all the way to the Pearly Gates and Heaven. Play by the exact official Monopoly rules, or switch on optional house rules in the lobby. AI bots can fill empty seats, and the table chat is unfiltered.",
+      "players": "2–10",
+      "categories": [
+        "Family",
+        "Party"
+      ],
+      "platform": "web",
+      "status": "ready",
+      "url": "https://bible-opoly.onrender.com",
+      "embed": true,
+      "prewarm": true,
+      "featured": false,
+      "badge": "New",
+      "art": "bible",
+      "accent": "#a64b2a",
+      "where": "In the browser",
+      "howToPlay": [
+        "One person creates a table and shares the room code. Everyone else joins from their own phone or browser. No accounts, and AI bots can fill empty seats.",
+        "Roll the dice and move around the board from Genesis (GO). Land on an unowned space to buy it, or it goes to a Live Auction if you decline.",
+        "Collect rent when others land on your spaces. Own every space in a color set to build Chapels, then a Temple, and charge more rent.",
+        "Draw from the Prophecy and Manna Chest decks, and watch out for the Lion's Den (Jail) and taxes like Tithe Offering and Temple Tax.",
+        "The host can turn on optional house rules in the lobby, such as the Sabbath Rest Jackpot or Double Genesis Salary. The last player who isn't bankrupt wins."
+      ]
+    },
+    {
       "slug": "roch-em",
       "title": "Roch 'Em",
       "tagline": "No-Limit Hold'em + Bomb Pots.",
