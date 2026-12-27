@@ -1,4 +1,4 @@
-const CACHE = "roch-games-v7";
+const CACHE = "roch-games-v8";
 
 const PRECACHE = [
   "/index.html",
@@ -21,6 +21,7 @@ const PRECACHE = [
   "/covers/family.svg",
   "/covers/doodle.svg",
   "/covers/rex.svg",
+  "/covers/risk.svg",
   "/icons/favicon.svg",
   "/icons/logo.svg",
   "/icons/icon-192.png",

@@ -112,6 +112,33 @@
       ]
     },
     {
+      "slug": "roch-risk",
+      "title": "Roch Risk",
+      "tagline": "Conquer 42 territories across 6 continents.",
+      "description": "The classic world domination board game for family game night, played on everybody's phone. Claim territories, collect armies, attack your neighbors with dice, trade in Risk card sets, and hold whole continents for bonus armies. Bots can fill empty seats, or play solo against them. Official Risk rules, room codes, no accounts.",
+      "players": "2–6",
+      "categories": [
+        "Family"
+      ],
+      "platform": "web",
+      "status": "ready",
+      "url": "https://roch-risk.onrender.com",
+      "embed": true,
+      "prewarm": true,
+      "featured": false,
+      "badge": "New",
+      "art": "risk",
+      "accent": "#3f8fc4",
+      "where": "In the browser",
+      "howToPlay": [
+        "One person hosts a room and shares the code. Everyone else joins on their own phone. No accounts, and bots can fill empty seats.",
+        "Territories are dealt out, then everyone places their starting armies.",
+        "On your turn, collect reinforcements (more for owning whole continents and for trading card sets) and place them on your territories.",
+        "Attack a neighboring enemy territory by rolling dice. The attacker rolls up to 3 dice, the defender up to 2, and ties go to the defender.",
+        "Finish your turn by fortifying: move armies from one of your territories to a connected one. The player who conquers all 42 territories wins."
+      ]
+    },
+    {
       "slug": "know-your-roch",
       "title": "Know Your Roch",
       "tagline": "How well do you know your people?",
